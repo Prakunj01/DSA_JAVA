@@ -1,0 +1,179 @@
+✅ DSA-Specific 60-Day Roadmap
+🔹 Phase 1: Basics + Arrays Revision (Day 1–20)
+
+Goal: Java syntax, OOP, arrays, recursion, strings, sorting
+
+Week 1 (Day 1–7): Java Basics + Loops + Arrays
+
+Topics:
+
+Day 1: Java Setup, main(), input/output, variables, data types
+
+Day 2: Loops, Conditionals, Functions
+
+Day 3: Arrays Basics (1D), Traversal, Reverse, Max/Min
+
+Day 4: Time Complexity (Big O), Space Complexity
+
+Day 5: Prefix Sum, Subarrays, Kadane’s Algorithm
+
+Day 6: Binary Search, Two Pointer Technique
+
+Day 7: Revision + 10 Easy Problems
+
+Daily Questions:
+
+Day 1–2: 3 questions (basic loops, patterns)
+
+Day 3–4: 4 questions (array basics)
+
+Day 5–6: 4 questions (Kadane + Binary Search)
+
+Day 7: 10 questions (mixed from week)
+
+Week 2 (Day 8–14): Strings + Recursion Basics
+
+Topics:
+
+Day 8: Strings (char array vs String)
+
+Day 9: StringBuilder, Palindrome, Reverse
+
+Day 10: Recursion Basics (factorial, power)
+
+Day 11: Advanced Recursion (subsets, permutations)
+
+Day 12: 2D Arrays, Matrix problems
+
+Day 13: Sorting (Bubble, Selection, Insertion)
+
+Day 14: Revision + 12 Easy/Medium problems
+
+Daily Questions:
+
+Day 8–10: 3–4 questions
+
+Day 11–13: 4–5 questions
+
+Day 14: 12 questions
+
+Week 3 (Day 15–20): Sorting + Binary Search + Revision
+
+Topics:
+
+Day 15: Merge Sort
+
+Day 16: Quick Sort
+
+Day 17: Binary Search Advanced (First/Last Occurrence, Rotated Array)
+
+Day 18: Sliding Window (Fixed + Variable size)
+
+Day 19: HashMap & Frequency Count
+
+Day 20: Full revision of Phase 1 + 15 questions
+
+✅ Phase 2: DSA Advanced + Interview Prep (Day 21–60)
+
+Goal: Linked List → Stacks → Trees → Graph → DP basics
+
+Week 4 (Day 21–27): Linked List
+
+Day 21: Singly Linked List basics, insert/delete
+
+Day 22: Reverse LL (Iterative + Recursive)
+
+Day 23: Detect Cycle (Floyd’s Cycle)
+
+Day 24: Middle of Linked List, Merge Two Sorted Lists
+
+Day 25: Doubly Linked List
+
+Day 26: Practice LL + HashMap mix
+
+Day 27: Revision + 10 questions
+
+Daily Questions: 4–5 LL problems
+
+Week 5 (Day 28–34): Stack + Queue
+
+Day 28: Stack using Array & LinkedList
+
+Day 29: Queue, Circular Queue, Deque
+
+Day 30: Min Stack, Next Greater Element
+
+Day 31: Sliding Window Maximum (Deque)
+
+Day 32: Stack-based problems (Parentheses, Daily Temperatures)
+
+Day 33: Queue-based problems (Rotten Oranges, Implement Stack using Queue)
+
+Day 34: Revision + 10 questions
+
+Week 6 (Day 35–41): Trees
+
+Day 35: Binary Tree Basics, Traversals (Pre, In, Post, Level Order)
+
+Day 36: BFS, DFS on Tree
+
+Day 37: Height of Tree, Diameter of Tree
+
+Day 38: Lowest Common Ancestor
+
+Day 39: Binary Search Tree (Insert, Search, Delete)
+
+Day 40: BST Problems
+
+Day 41: Revision + 10 problems
+
+Week 7 (Day 42–48): Graph Basics
+
+Day 42: Graph Representation (Adjacency List/Matrix)
+
+Day 43: BFS & DFS on Graph
+
+Day 44: Detect Cycle in Graph
+
+Day 45: Topological Sort (Kahn’s + DFS)
+
+Day 46: Shortest Path (Dijkstra, BFS for unweighted)
+
+Day 47: Connected Components, Number of Islands
+
+Day 48: Revision + 10 problems
+
+Week 8 (Day 49–60): DP + Advanced + Mock
+
+Day 49: Fibonacci DP, Climbing Stairs
+
+Day 50: 0/1 Knapsack
+
+Day 51: LCS, LIS
+
+Day 52: Matrix DP (Min Path Sum, Unique Paths)
+
+Day 53: Subset Sum
+
+Day 54: DP Practice (Mixed)
+
+Day 55–59: Full mock interviews (Striver SDE Sheet)
+
+Day 60: Final Revision + 20 problems
+
+✅ Number of Questions per Day
+
+Normal Day: 3–5 questions
+
+Revision Day: 10–15 questions
+
+Mock Day: 20 questions
+
+✅ Java-Specific Must Do
+
+✔ Collections Framework (ArrayList, HashMap, HashSet)
+✔ Comparator vs Comparable
+✔ String vs StringBuilder vs StringBuffer
+✔ Java Memory Management & Garbage Collection (Basic theory for interviews)
+✔ OOP Concepts (Encapsulation, Inheritance, Polymorphism, Abstraction)
+✔ Multithreading basics (only if time)
